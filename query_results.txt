@@ -1,0 +1,255 @@
+          store_name          |   month    |  revenue  |   cogs    | payroll  | other_expenses | operating_profit | result 
+------------------------------+------------+-----------+-----------+----------+----------------+------------------+--------
+ ABC Foodmart Astoria         | 2026-06-01 | 255396.75 | 169146.89 | 47974.45 |       31104.05 |          7171.36 | Profit
+ ABC Foodmart Astoria         | 2026-07-01 | 266458.19 | 176567.25 | 49195.88 |       30533.67 |         10161.39 | Profit
+ ABC Foodmart Astoria         | 2026-08-01 | 256062.98 | 169537.77 | 48090.64 |       29119.93 |          9314.64 | Profit
+ ABC Foodmart Astoria         | 2026-09-01 | 275860.06 | 183023.66 | 49040.12 |       33312.08 |         10484.20 | Profit
+ ABC Foodmart Astoria         | 2026-10-01 | 298382.70 | 194898.96 | 48193.00 |       29879.21 |         25411.53 | Profit
+ ABC Foodmart Astoria         | 2026-11-01 | 289859.33 | 189861.88 | 45987.91 |       32807.16 |         21202.38 | Profit
+ ABC Foodmart Bay Ridge       | 2026-08-01 |      0.00 |      0.00 |     0.00 |       36699.32 |        -36699.32 | Loss
+ ABC Foodmart Bay Ridge       | 2026-09-01 |  79429.29 |  52691.42 | 36041.73 |       33793.01 |        -43096.86 | Loss
+ ABC Foodmart Bay Ridge       | 2026-10-01 | 122813.81 |  80372.21 | 37102.27 |       27658.66 |        -22319.33 | Loss
+ ABC Foodmart Bay Ridge       | 2026-11-01 | 152988.35 | 100425.32 | 36108.00 |       30045.89 |        -13590.86 | Loss
+ ABC Foodmart Bushwick        | 2026-08-01 |      0.00 |      0.00 |     0.00 |       36387.45 |        -36387.45 | Loss
+ ABC Foodmart Bushwick        | 2026-09-01 |  77333.52 |  51210.89 | 36849.67 |       35059.75 |        -45786.79 | Loss
+ ABC Foodmart Bushwick        | 2026-10-01 | 112779.58 |  73701.66 | 37386.24 |       29981.19 |        -28289.51 | Loss
+ ABC Foodmart Bushwick        | 2026-11-01 | 143023.82 |  93827.63 | 33634.09 |       31362.41 |        -15800.31 | Loss
+ ABC Foodmart Jackson Heights | 2026-06-01 | 213148.96 | 141260.50 | 48586.58 |       28371.85 |         -5069.96 | Loss
+ ABC Foodmart Jackson Heights | 2026-07-01 | 219818.70 | 145898.58 | 48629.39 |       28339.35 |         -3048.63 | Loss
+ ABC Foodmart Jackson Heights | 2026-08-01 | 216095.59 | 142920.46 | 49132.15 |       27758.34 |         -3715.36 | Loss
+ ABC Foodmart Jackson Heights | 2026-09-01 | 222295.06 | 147438.59 | 48990.33 |       26089.71 |          -223.57 | Loss
+ ABC Foodmart Jackson Heights | 2026-10-01 | 243997.48 | 159454.18 | 47456.36 |       27613.48 |          9473.45 | Profit
+ ABC Foodmart Jackson Heights | 2026-11-01 | 236970.87 | 155361.26 | 45403.18 |       26881.34 |          9325.09 | Profit
+ ABC Foodmart Park Slope      | 2026-08-01 |      0.00 |      0.00 |     0.00 |       42833.96 |        -42833.96 | Loss
+ ABC Foodmart Park Slope      | 2026-09-01 | 105094.27 |  69717.76 | 37266.73 |       43866.24 |        -45756.46 | Loss
+ ABC Foodmart Park Slope      | 2026-10-01 | 144270.09 |  94291.21 | 36307.09 |       40412.45 |        -26740.66 | Loss
+ ABC Foodmart Park Slope      | 2026-11-01 | 181204.74 | 118740.76 | 35934.18 |       42404.20 |        -15874.40 | Loss
+(24 rows)
+
+          store_name          | borough  |   month    | transactions |  revenue  | mom_growth_pct | pct_of_queens_avg 
+------------------------------+----------+------------+--------------+-----------+----------------+-------------------
+ ABC Foodmart Bay Ridge       | Brooklyn | 2026-09-01 |         2712 |  79429.29 |                |              31.9
+ ABC Foodmart Bay Ridge       | Brooklyn | 2026-10-01 |         4117 | 122813.81 |           54.6 |              45.3
+ ABC Foodmart Bay Ridge       | Brooklyn | 2026-11-01 |         5174 | 152988.35 |           24.6 |              58.1
+ ABC Foodmart Bushwick        | Brooklyn | 2026-09-01 |         2636 |  77333.52 |                |              31.0
+ ABC Foodmart Bushwick        | Brooklyn | 2026-10-01 |         3848 | 112779.58 |           45.8 |              41.6
+ ABC Foodmart Bushwick        | Brooklyn | 2026-11-01 |         4853 | 143023.82 |           26.8 |              54.3
+ ABC Foodmart Park Slope      | Brooklyn | 2026-09-01 |         3558 | 105094.27 |                |              42.2
+ ABC Foodmart Park Slope      | Brooklyn | 2026-10-01 |         4877 | 144270.09 |           37.3 |              53.2
+ ABC Foodmart Park Slope      | Brooklyn | 2026-11-01 |         6092 | 181204.74 |           25.6 |              68.8
+ ABC Foodmart Astoria         | Queens   | 2026-09-01 |         9437 | 275860.06 |                |             110.8
+ ABC Foodmart Astoria         | Queens   | 2026-10-01 |        10044 | 298382.70 |            8.2 |             110.0
+ ABC Foodmart Astoria         | Queens   | 2026-11-01 |         9707 | 289859.33 |           -2.9 |             110.0
+ ABC Foodmart Jackson Heights | Queens   | 2026-09-01 |         7648 | 222295.06 |                |              89.2
+ ABC Foodmart Jackson Heights | Queens   | 2026-10-01 |         8324 | 243997.48 |            9.8 |              90.0
+ ABC Foodmart Jackson Heights | Queens   | 2026-11-01 |         8059 | 236970.87 |           -2.9 |              90.0
+(15 rows)
+
+     product_class     | products | pct_of_products | gross_profit | pct_of_profit 
+-----------------------+----------+-----------------+--------------+---------------
+ A: top 80% of profit  |       85 |            53.1 |   1122287.61 |          80.0
+ B: next 15% of profit |       42 |            26.3 |    209804.89 |          15.0
+ C: last 5% of profit  |       33 |            20.6 |     70842.81 |           5.0
+(3 rows)
+
+           product_name           |   category_name   | normal_daily_units | holiday_daily_units | lift_pct | lift_vs_average_product | lift_rank 
+----------------------------------+-------------------+--------------------+---------------------+----------+-------------------------+-----------
+ Unsalted Butter (1 lb)           | Dairy             |                4.3 |                13.9 |    223.5 |                    2.53 |         1
+ Whole Turkey (per lb)            | Meat & Seafood    |               40.9 |               124.6 |    204.5 |                    2.38 |         2
+ Canned Pumpkin (15 oz)           | Canned Goods      |               47.0 |               140.6 |    199.1 |                    2.34 |         3
+ Dinner Rolls (12 pk)             | Bakery            |               19.0 |                53.4 |    181.6 |                    2.20 |         4
+ Heavy Cream (1 pt)               | Dairy             |              146.1 |               405.6 |    177.6 |                    2.17 |         5
+ Apple Pie (9 in)                 | Bakery            |               46.8 |               129.7 |    177.0 |                    2.17 |         6
+ Stuffing Mix (6 oz)              | Pantry            |               83.3 |               227.9 |    173.5 |                    2.14 |         7
+ Cranberry Sauce Can (14 oz)      | Canned Goods      |               86.5 |               234.1 |    170.6 |                    2.12 |         8
+ Pumpkin Pie (9 in)               | Bakery            |                6.0 |                15.8 |    165.0 |                    2.07 |         9
+ Diet Cola (12 pk cans)           | Beverages         |                4.3 |                 7.4 |     72.2 |                    1.35 |        10
+ Toilet Paper (12 roll)           | Household Items   |                8.8 |                14.0 |     58.8 |                    1.24 |        11
+ Ibuprofen Pain Reliever (100 ct) | Health & Wellness |                9.4 |                14.6 |     55.8 |                    1.22 |        12
+ Cola (12 pk cans)                | Beverages         |               22.4 |                32.9 |     46.6 |                    1.15 |        13
+ Salted Pretzels (16 oz)          | Snacks & Candy    |               14.9 |                21.6 |     45.4 |                    1.14 |        14
+ Sliced White Bread               | Bakery            |               11.9 |                17.3 |     45.1 |                    1.13 |        15
+(15 rows)
+
+            period             | avg_shelf_price | avg_vendor_cost | avg_daily_units | avg_daily_revenue | avg_daily_gross_profit | margin_pct 
+-------------------------------+-----------------+-----------------+-----------------+-------------------+------------------------+------------
+ 1. Before increases (Jun-Jul) |            8.99 |            5.85 |            33.5 |            301.22 |                 105.25 |       34.9
+ 2. After first +8% (Aug-Sep)  |            9.42 |            6.13 |            31.5 |            296.47 |                 103.59 |       34.9
+ 3. After second +8% (Oct-Nov) |           10.33 |            6.79 |            28.8 |            297.39 |                 101.79 |       34.2
+(3 rows)
+
+   category_name   | vendor_cost_change_pct | shelf_price_change_pct | gap_pts |             action             
+-------------------+------------------------+------------------------+---------+--------------------------------
+ Beverages         |                    4.9 |                   -0.1 |    -5.0 | Margin squeezed: review prices
+ Household Items   |                    5.4 |                    0.7 |    -4.7 | Margin squeezed: review prices
+ Dairy             |                    5.0 |                    0.4 |    -4.6 | Margin squeezed: review prices
+ Canned Goods      |                    4.8 |                    0.5 |    -4.2 | Margin squeezed: review prices
+ Meat & Seafood    |                    6.0 |                    1.8 |    -4.2 | Margin squeezed: review prices
+ Health & Wellness |                    4.9 |                    0.8 |    -4.1 | Margin squeezed: review prices
+ Bakery            |                    4.8 |                    0.9 |    -3.9 | Margin squeezed: review prices
+ Snacks & Candy    |                    4.6 |                    1.0 |    -3.6 | Margin squeezed: review prices
+ Produce           |                    4.7 |                    1.6 |    -3.1 | Margin squeezed: review prices
+ Frozen Foods      |                    5.0 |                    2.5 |    -2.4 | Margin squeezed: review prices
+ Pantry            |                    4.6 |                    2.2 |    -2.4 | Margin squeezed: review prices
+ Personal Care     |                    4.9 |                    3.0 |    -1.9 | Margin squeezed: review prices
+ Deli              |                    5.0 |                    3.9 |    -1.0 | Margin squeezed: review prices
+(13 rows)
+
+          store_name          | ebt_share_before_pct | daily_tx_before | daily_tx_during_lapse | daily_tx_restock_week | ebt_share_restock_pct | snap_exposure_rank 
+------------------------------+----------------------+-----------------+-----------------------+-----------------------+-----------------------+--------------------
+ ABC Foodmart Astoria         |                 10.0 |             316 |                   316 |                   343 |                  14.5 |                  1
+ ABC Foodmart Jackson Heights |                  9.8 |             259 |                   262 |                   284 |                  14.8 |                  2
+ ABC Foodmart Bushwick        |                  5.4 |             135 |                   150 |                   167 |                   7.7 |                  3
+ ABC Foodmart Bay Ridge       |                  5.2 |             140 |                   163 |                   179 |                   6.7 |                  4
+ ABC Foodmart Park Slope      |                  5.1 |             166 |                   193 |                   204 |                   6.2 |                  5
+(5 rows)
+
+          vendor_name          | orders_delivered | on_time_pct | avg_days_late_when_late | fill_rate_pct | total_spend | reliability_rank 
+-------------------------------+------------------+-------------+-------------------------+---------------+-------------+------------------
+ Queens Bakehouse Supply       |               99 |        96.0 |                     1.0 |          99.2 |   299515.06 |                1
+ CleanHome Supply Inc.         |               99 |        93.9 |                     1.5 |          99.3 |   102081.83 |                2
+ CarePlus Distributors         |               99 |        93.9 |                     1.0 |          99.3 |   339656.54 |                3
+ Boro Deli Provisions          |               99 |        92.9 |                     1.0 |          98.9 |   198834.24 |                4
+ Metro Pantry Wholesale        |               99 |        92.9 |                     1.3 |          98.9 |   462752.54 |                5
+ Hudson Valley Dairy           |               99 |        91.9 |                     1.0 |          98.7 |   303039.93 |                6
+ Arctic Frozen Distributors    |               99 |        90.9 |                     1.3 |          98.6 |   261043.93 |                7
+ Empire Meat Packers           |               99 |        89.9 |                     1.7 |          99.1 |   235790.02 |                8
+ Fresh Valley Produce Co.      |               99 |        89.9 |                     1.4 |          98.8 |   423993.90 |                9
+ Liberty Beverage Distributors |               99 |        87.9 |                     1.5 |          98.9 |   144562.45 |               10
+ Tri-State Snack Supply        |               99 |        87.9 |                     1.7 |          98.6 |    93330.76 |               11
+ Northeast Grocers Wholesale   |               94 |        69.1 |                     2.3 |          97.3 |   393013.07 |               12
+ Atlantic Coast Seafood        |               98 |        67.3 |                     2.0 |          97.5 |    16480.28 |               13
+(13 rows)
+
+          store_name          |          product_name           | qty_on_hand | reorder_level | avg_daily_units | days_of_stock_left | order_qty_for_2_weeks |        cheapest_vendor        | est_order_cost 
+------------------------------+---------------------------------+-------------+---------------+-----------------+--------------------+-----------------------+-------------------------------+----------------
+ ABC Foodmart Jackson Heights | Rolled Oats (42 oz)             |           0 |            20 |             6.6 |                0.0 |                    94 | Northeast Grocers Wholesale   |         304.56
+ ABC Foodmart Park Slope      | Italian Sausage (1 lb)          |           0 |            11 |             3.6 |                0.0 |                    52 | Empire Meat Packers           |         190.84
+ ABC Foodmart Jackson Heights | Trash Bags (40 ct)              |           0 |             5 |             1.1 |                0.0 |                    17 | CleanHome Supply Inc.         |          89.25
+ ABC Foodmart Bushwick        | Energy Drink (16 oz)            |           2 |            64 |            21.1 |                0.1 |                   294 | Liberty Beverage Distributors |         573.30
+ ABC Foodmart Bay Ridge       | Shredded Mozzarella (8 oz)      |           2 |            42 |            13.8 |                0.1 |                   192 | Hudson Valley Dairy           |         506.88
+ ABC Foodmart Astoria         | Garlic (3 pk)                   |           2 |            77 |            25.4 |                0.1 |                   353 | Fresh Valley Produce Co.      |         430.66
+ ABC Foodmart Astoria         | Bacon (12 oz)                   |           1 |            18 |             6.0 |                0.2 |                    83 | Empire Meat Packers           |         343.62
+ ABC Foodmart Jackson Heights | Fresh Mozzarella (8 oz)         |           1 |            18 |             5.8 |                0.2 |                    80 | Boro Deli Provisions          |         296.00
+ ABC Foodmart Bay Ridge       | Whole Turkey (per lb)           |           5 |            41 |            13.4 |                0.4 |                   183 | Empire Meat Packers           |         263.52
+ ABC Foodmart Park Slope      | Lemons                          |           1 |             9 |             2.8 |                0.4 |                    38 | Fresh Valley Produce Co.      |          17.86
+ ABC Foodmart Astoria         | Trail Mix (10 oz)               |           3 |            17 |             5.4 |                0.6 |                    72 | Tri-State Snack Supply        |         305.28
+ ABC Foodmart Jackson Heights | Potato Chips (8 oz)             |           4 |            22 |             7.3 |                0.6 |                    98 | Northeast Grocers Wholesale   |         266.56
+ ABC Foodmart Bay Ridge       | Pumpkin Pie (9 in)              |           1 |             6 |             1.8 |                0.6 |                    24 | Queens Bakehouse Supply       |         152.40
+ ABC Foodmart Astoria         | Roma Tomatoes (per lb)          |          54 |           240 |            79.9 |                0.7 |                  1066 | Fresh Valley Produce Co.      |        1385.80
+ ABC Foodmart Astoria         | Granulated Sugar (4 lb)         |          11 |            46 |            15.2 |                0.7 |                   202 | Northeast Grocers Wholesale   |         571.66
+ ABC Foodmart Park Slope      | Peanut Butter (16 oz)           |           9 |            38 |            12.6 |                0.7 |                   168 | Northeast Grocers Wholesale   |         420.00
+ ABC Foodmart Bushwick        | Toothbrush (2 pk)               |           5 |            23 |             7.6 |                0.7 |                   103 | CarePlus Distributors         |         270.89
+ ABC Foodmart Park Slope      | Chicken Broth (32 oz)           |           4 |            19 |             6.1 |                0.7 |                    82 | Northeast Grocers Wholesale   |         176.30
+ ABC Foodmart Bushwick        | Chicken Nuggets (2 lb)          |           1 |             5 |             1.4 |                0.7 |                    20 | Arctic Frozen Distributors    |         128.40
+ ABC Foodmart Bushwick        | Antibiotic Ointment (1 oz)      |           1 |             5 |             1.4 |                0.7 |                    20 | CarePlus Distributors         |          90.60
+ ABC Foodmart Bushwick        | Bar Soap (4 pk)                 |           8 |            30 |             9.9 |                0.8 |                   132 | CarePlus Distributors         |         403.92
+ ABC Foodmart Park Slope      | Flour Tortillas (10 ct)         |           7 |            25 |             8.3 |                0.8 |                   109 | Queens Bakehouse Supply       |         240.89
+ ABC Foodmart Astoria         | Potato Chips (8 oz)             |           7 |            24 |             7.8 |                0.9 |                   102 | Northeast Grocers Wholesale   |         277.44
+ ABC Foodmart Bay Ridge       | Frozen Mixed Vegetables (16 oz) |          22 |            64 |            21.3 |                1.0 |                   277 | Arctic Frozen Distributors    |         487.52
+ ABC Foodmart Jackson Heights | Ketchup (32 oz)                 |          13 |            38 |            12.5 |                1.0 |                   163 | Metro Pantry Wholesale        |         376.53
+ ABC Foodmart Bay Ridge       | Paper Towels (6 roll)           |           1 |             5 |             1.0 |                1.0 |                    13 | CleanHome Supply Inc.         |          80.73
+ ABC Foodmart Bay Ridge       | Vegetable Oil (48 oz)           |          18 |            45 |            14.8 |                1.2 |                   189 | Metro Pantry Wholesale        |         676.62
+ ABC Foodmart Park Slope      | Toothpaste (4 oz)               |           4 |             9 |             3.0 |                1.3 |                    38 | CarePlus Distributors         |          96.14
+ ABC Foodmart Park Slope      | Romaine Hearts (3 pk)           |          28 |            60 |            20.0 |                1.4 |                   252 | Fresh Valley Produce Co.      |         705.60
+ ABC Foodmart Park Slope      | Oat Milk (64 oz)                |          12 |            26 |             8.5 |                1.4 |                   107 | Hudson Valley Dairy           |         338.12
+ ABC Foodmart Astoria         | Rotisserie Chicken              |           5 |            11 |             3.5 |                1.4 |                    44 | Boro Deli Provisions          |         253.00
+ ABC Foodmart Jackson Heights | Milk Chocolate Bar              |          14 |            31 |            10.1 |                1.4 |                   129 | Northeast Grocers Wholesale   |         150.93
+ ABC Foodmart Park Slope      | Mixed Nuts (10 oz)              |           8 |            17 |             5.5 |                1.5 |                    69 | Northeast Grocers Wholesale   |         360.18
+ ABC Foodmart Park Slope      | Navel Oranges (per lb)          |          24 |            49 |            16.1 |                1.5 |                   201 | Fresh Valley Produce Co.      |         245.22
+ ABC Foodmart Park Slope      | Avocado (Hass)                  |          17 |            35 |            11.4 |                1.5 |                   143 | Fresh Valley Produce Co.      |         165.88
+ ABC Foodmart Bay Ridge       | Canned Peaches (15 oz)          |          14 |            28 |             9.3 |                1.5 |                   116 | Northeast Grocers Wholesale   |         158.92
+ ABC Foodmart Bushwick        | Diced Tomatoes Can (14.5 oz)    |         123 |           237 |            78.7 |                1.6 |                   979 | Northeast Grocers Wholesale   |         871.31
+ ABC Foodmart Jackson Heights | Energy Drink (16 oz)            |          53 |           103 |            34.1 |                1.6 |                   425 | Liberty Beverage Distributors |         828.75
+ ABC Foodmart Bay Ridge       | Peanut Butter (16 oz)           |          17 |            32 |            10.5 |                1.6 |                   130 | Northeast Grocers Wholesale   |         325.00
+ ABC Foodmart Jackson Heights | Garlic (3 pk)                   |          34 |            65 |            21.4 |                1.6 |                   265 | Fresh Valley Produce Co.      |         323.30
+ ABC Foodmart Jackson Heights | Hand Soap (7.5 oz)              |          64 |           115 |            38.1 |                1.7 |                   469 | CarePlus Distributors         |         773.85
+ ABC Foodmart Bay Ridge       | Toothbrush (2 pk)               |          15 |            28 |             9.1 |                1.7 |                   112 | CarePlus Distributors         |         294.56
+ ABC Foodmart Jackson Heights | Blueberries (6 oz)              |          15 |            27 |             8.9 |                1.7 |                   109 | Fresh Valley Produce Co.      |         259.42
+ ABC Foodmart Park Slope      | Ribeye Steak (per lb)           |           5 |             9 |             2.7 |                1.8 |                    34 | Empire Meat Packers           |         402.56
+ ABC Foodmart Jackson Heights | Canned Tuna (5 oz)              |          44 |            73 |            24.3 |                1.8 |                   296 | Northeast Grocers Wholesale   |         334.48
+ ABC Foodmart Jackson Heights | Sports Drink (8 pk)             |           8 |            14 |             4.6 |                1.8 |                    56 | Liberty Beverage Distributors |         235.76
+ ABC Foodmart Bay Ridge       | Whole Milk (1 gal)              |           6 |            10 |             3.3 |                1.8 |                    41 | Hudson Valley Dairy           |         143.09
+ ABC Foodmart Bay Ridge       | Spring Water (24 pk)            |           5 |             9 |             2.9 |                1.8 |                    35 | Northeast Grocers Wholesale   |         127.05
+ ABC Foodmart Bushwick        | Sliced White Bread              |           4 |             7 |             2.2 |                1.8 |                    28 | Queens Bakehouse Supply       |          56.84
+ ABC Foodmart Jackson Heights | Bagels (6 pk)                   |          31 |            49 |            16.3 |                1.9 |                   198 | Queens Bakehouse Supply       |         550.44
+ ABC Foodmart Park Slope      | Blueberries (6 oz)              |          14 |            23 |             7.5 |                1.9 |                    91 | Fresh Valley Produce Co.      |         216.58
+ ABC Foodmart Bushwick        | Toilet Paper (12 roll)          |           3 |             5 |             1.6 |                1.9 |                    20 | Northeast Grocers Wholesale   |         151.20
+ ABC Foodmart Bushwick        | Frozen Burritos (8 pk)          |          10 |            15 |             4.9 |                2.0 |                    59 | Arctic Frozen Distributors    |         322.14
+ ABC Foodmart Bay Ridge       | Strawberry Jam (18 oz)          |          14 |            21 |             7.0 |                2.0 |                    84 | Metro Pantry Wholesale        |         238.56
+ ABC Foodmart Park Slope      | Frozen Broccoli Florets (12 oz) |          18 |            28 |             9.2 |                2.0 |                   111 | Arctic Frozen Distributors    |         186.48
+ ABC Foodmart Jackson Heights | Plain Croissants (4 pk)         |           4 |             6 |             2.0 |                2.0 |                    24 | Queens Bakehouse Supply       |          99.60
+ ABC Foodmart Astoria         | Apple Pie (9 in)                |          51 |            74 |            24.4 |                2.1 |                   291 | Queens Bakehouse Supply       |        2013.72
+ ABC Foodmart Park Slope      | Bleach (81 oz)                  |          30 |            42 |            14.0 |                2.1 |                   166 | Northeast Grocers Wholesale   |         507.96
+ ABC Foodmart Jackson Heights | Oat Milk (64 oz)                |          26 |            38 |            12.4 |                2.1 |                   148 | Hudson Valley Dairy           |         467.68
+ ABC Foodmart Jackson Heights | Strawberry Jam (18 oz)          |          24 |            36 |            11.7 |                2.1 |                   140 | Metro Pantry Wholesale        |         397.60
+ ABC Foodmart Bay Ridge       | All-Purpose Cleaner (32 oz)     |          25 |            37 |            12.0 |                2.1 |                   144 | Northeast Grocers Wholesale   |         375.84
+ ABC Foodmart Bushwick        | Hand Sanitizer (8 oz)           |          15 |            22 |             7.2 |                2.1 |                    87 | CarePlus Distributors         |         200.10
+ ABC Foodmart Jackson Heights | Pumpkin Pie (9 in)              |           6 |             9 |             2.7 |                2.2 |                    32 | Queens Bakehouse Supply       |         203.20
+ ABC Foodmart Park Slope      | Lemon-Lime Soda (2 L)           |          40 |            52 |            17.1 |                2.3 |                   201 | Liberty Beverage Distributors |         351.75
+ ABC Foodmart Astoria         | Feta Crumbles (6 oz)            |          26 |            34 |            11.1 |                2.3 |                   129 | Hudson Valley Dairy           |         334.11
+ ABC Foodmart Jackson Heights | Cheddar Block (8 oz)            |          18 |            23 |             7.4 |                2.4 |                    85 | Hudson Valley Dairy           |         254.15
+ ABC Foodmart Jackson Heights | Cola (12 pk cans)               |          17 |            21 |             6.9 |                2.5 |                    80 | Liberty Beverage Distributors |         366.40
+ ABC Foodmart Astoria         | Sports Drink (8 pk)             |          16 |            19 |             6.3 |                2.5 |                    72 | Liberty Beverage Distributors |         303.12
+ ABC Foodmart Jackson Heights | Chicken Thighs (per lb)         |         153 |           173 |            57.5 |                2.7 |                   652 | Empire Meat Packers           |        1323.56
+ ABC Foodmart Jackson Heights | Gala Apples (per lb)            |          47 |            52 |            17.2 |                2.7 |                   194 | Fresh Valley Produce Co.      |         261.90
+ ABC Foodmart Astoria         | Vanilla Ice Cream (1.5 qt)      |          63 |            69 |            22.8 |                2.8 |                   257 | Arctic Frozen Distributors    |        1102.53
+ ABC Foodmart Bushwick        | Cola (12 pk cans)               |          13 |            15 |             4.7 |                2.8 |                    54 | Liberty Beverage Distributors |         247.32
+ ABC Foodmart Astoria         | Sponges (3 pk)                  |          58 |            61 |            20.3 |                2.9 |                   226 | CleanHome Supply Inc.         |         411.32
+ ABC Foodmart Jackson Heights | Honey Nut Cereal (12 oz)        |          32 |            34 |            11.2 |                2.9 |                   126 | Northeast Grocers Wholesale   |         374.22
+ ABC Foodmart Bushwick        | Extra Virgin Olive Oil (500 ml) |          15 |            16 |             5.3 |                2.9 |                    59 | Northeast Grocers Wholesale   |         365.21
+ ABC Foodmart Park Slope      | Canned Pumpkin (15 oz)          |          49 |            52 |            17.1 |                2.9 |                   191 | Northeast Grocers Wholesale   |         341.89
+ ABC Foodmart Jackson Heights | Whole Turkey (per lb)           |          61 |            63 |            20.9 |                2.9 |                   233 | Empire Meat Packers           |         335.52
+ ABC Foodmart Park Slope      | Ground Coffee (12 oz)           |          14 |            15 |             4.9 |                2.9 |                    55 | Northeast Grocers Wholesale   |         334.95
+ ABC Foodmart Bay Ridge       | Blueberry Muffins (4 pk)        |          13 |            14 |             4.5 |                2.9 |                    50 | Queens Bakehouse Supply       |         194.50
+ ABC Foodmart Bay Ridge       | Diet Cola (12 pk cans)          |           4 |             5 |             1.0 |                4.1 |                    10 | Northeast Grocers Wholesale   |          47.50
+ ABC Foodmart Park Slope      | Diet Cola (12 pk cans)          |           5 |             5 |             1.1 |                4.4 |                    12 | Northeast Grocers Wholesale   |          57.00
+ ABC Foodmart Park Slope      | Tortilla Chips (13 oz)          |           5 |             5 |             0.9 |                5.4 |                     9 | Tri-State Snack Supply        |          29.34
+ ABC Foodmart Jackson Heights | Beef Stew Meat (per lb)         |           3 |             5 |             0.5 |                6.0 |                     4 | Empire Meat Packers           |          21.88
+ ABC Foodmart Bay Ridge       | Atlantic Salmon Fillet (per lb) |           4 |             5 |             0.6 |                6.6 |                     5 | Empire Meat Packers           |          36.15
+ ABC Foodmart Bushwick        | Trash Bags (40 ct)              |           5 |             5 |             0.7 |                7.4 |                     5 | CleanHome Supply Inc.         |          26.25
+ ABC Foodmart Bushwick        | Beef Stew Meat (per lb)         |           4 |             5 |             0.5 |                8.6 |                     3 | Empire Meat Packers           |          16.41
+(86 rows)
+
+          store_name          |      time_block      | avg_customers_per_hour | avg_cashiers_on_duty | customers_per_cashier | staffing_status 
+------------------------------+----------------------+------------------------+----------------------+-----------------------+-----------------
+ ABC Foodmart Astoria         | 1. Morning (7-11)    |                   15.9 |                  2.0 |                   7.9 | Overstaffed
+ ABC Foodmart Astoria         | 2. Midday (11-14)    |                   26.8 |                  1.8 |                  15.2 | Balanced
+ ABC Foodmart Astoria         | 3. Afternoon (14-17) |                   24.7 |                  1.6 |                  15.3 | Balanced
+ ABC Foodmart Astoria         | 4. Evening (17-22)   |                   22.3 |                  1.6 |                  14.2 | Balanced
+ ABC Foodmart Bay Ridge       | 1. Morning (7-11)    |                    7.7 |                  1.7 |                   4.6 | Overstaffed
+ ABC Foodmart Bay Ridge       | 2. Midday (11-14)    |                   12.5 |                  1.6 |                   8.1 | Balanced
+ ABC Foodmart Bay Ridge       | 3. Afternoon (14-17) |                   11.4 |                  1.6 |                   7.3 | Balanced
+ ABC Foodmart Bay Ridge       | 4. Evening (17-22)   |                   10.7 |                  1.4 |                   7.6 | Balanced
+ ABC Foodmart Bushwick        | 1. Morning (7-11)    |                    6.9 |                  1.7 |                   4.1 | Overstaffed
+ ABC Foodmart Bushwick        | 2. Midday (11-14)    |                   11.6 |                  1.5 |                   7.5 | Balanced
+ ABC Foodmart Bushwick        | 3. Afternoon (14-17) |                   10.9 |                  1.5 |                   7.1 | Balanced
+ ABC Foodmart Bushwick        | 4. Evening (17-22)   |                   10.1 |                  1.4 |                   7.4 | Balanced
+ ABC Foodmart Jackson Heights | 1. Morning (7-11)    |                   13.1 |                  2.0 |                   6.5 | Overstaffed
+ ABC Foodmart Jackson Heights | 2. Midday (11-14)    |                   22.5 |                  1.8 |                  12.7 | Balanced
+ ABC Foodmart Jackson Heights | 3. Afternoon (14-17) |                   20.4 |                  1.6 |                  12.6 | Balanced
+ ABC Foodmart Jackson Heights | 4. Evening (17-22)   |                   18.4 |                  1.6 |                  11.8 | Balanced
+ ABC Foodmart Park Slope      | 1. Morning (7-11)    |                    9.4 |                  1.7 |                   5.5 | Overstaffed
+ ABC Foodmart Park Slope      | 2. Midday (11-14)    |                   14.3 |                  1.6 |                   9.1 | Balanced
+ ABC Foodmart Park Slope      | 3. Afternoon (14-17) |                   13.8 |                  1.6 |                   8.7 | Balanced
+ ABC Foodmart Park Slope      | 4. Evening (17-22)   |                   12.2 |                  1.4 |                   8.5 | Balanced
+(20 rows)
+
+          store_name          |  revenue  | payroll_cost | payroll_pct_of_sales | overtime_cost | overtime_pct_of_payroll | sales_per_labor_hour 
+------------------------------+-----------+--------------+----------------------+---------------+-------------------------+----------------------
+ ABC Foodmart Bushwick        | 318428.77 |    100585.00 |                 31.6 |       3084.00 |                     3.1 |                63.79
+ ABC Foodmart Bay Ridge       | 341829.80 |    101967.00 |                 29.8 |       4698.00 |                     4.6 |                67.93
+ ABC Foodmart Park Slope      | 414033.82 |    102083.00 |                 24.7 |       4374.00 |                     4.3 |                82.18
+ ABC Foodmart Jackson Heights | 657095.78 |    132710.00 |                 20.2 |       6246.00 |                     4.7 |               100.78
+ ABC Foodmart Astoria         | 807603.38 |    134070.00 |                 16.6 |       6810.00 |                     5.1 |               122.66
+(5 rows)
+
+          store_name          | cash_pct | credit_and_mobile_pct | debit_pct | ebt_pct | est_card_fees | fees_pct_of_revenue 
+------------------------------+----------+-----------------------+-----------+---------+---------------+---------------------
+ ABC Foodmart Bay Ridge       |     11.9 |                  63.7 |      20.5 |     3.9 |       6385.30 |                1.80
+ ABC Foodmart Bushwick        |     11.9 |                  63.2 |      20.5 |     4.4 |       5944.82 |                1.78
+ ABC Foodmart Park Slope      |     12.6 |                  63.0 |      20.1 |     4.4 |       7640.35 |                1.77
+ ABC Foodmart Astoria         |     30.5 |                  37.8 |      22.3 |     9.4 |      19166.40 |                1.17
+ ABC Foodmart Jackson Heights |     30.4 |                  37.7 |      22.4 |     9.4 |      15782.21 |                1.17
+(5 rows)
+
