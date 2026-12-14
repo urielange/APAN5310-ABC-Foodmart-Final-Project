@@ -1,5 +1,5 @@
 # APAN5310 Final Project: ABC Foodmart
-This is the repository that houses all the files associated with the the ABC Foodmart final project that was done for the SQL &amp; Relational Databases course. This includes associated SQL files (.sql), Python files through Jupyter Notebook (.ipynb), and the ERD (.pdf).
+This is the repository that houses all the files associated with the the ABC Foodmart final project that was done for the SQL &amp; Relational Databases course. This includes associated SQL files (.sql), Python files through Jupyter Notebook (.ipynb), sample data files (.py, .csv) and the ERD (.pdf).
 
 ## Project Details
 * Course: APAN5310 - SQL & Relational Databases
@@ -7,9 +7,11 @@ This is the repository that houses all the files associated with the the ABC Foo
   
 ## Table of Contents
 1. Database Schema ERD (via LucidChart)
-2. CREATE TABLE statements (.sql)
-3. ETL Pipeline (.ipynb)
-4. SQL Queries for Metabase (.sql)
+2. CREATE TABLE statements (ABC_Foodmart.sql)
+3. ETL Pipeline (ABC_Foodmart_ETL.ipynb)
+4. SQL Queries for Metabase (abc_foodmart_queries.sql)
+5. Sample data generator script (generate_data.py) & associated files
+6. Sample data files (.csv)
    
 ## Project Overview
 ### Scenario: ABC Foodmart
